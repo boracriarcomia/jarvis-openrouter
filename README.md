@@ -15,6 +15,8 @@ Assistente de voz para Windows, em português do Brasil, que funciona com uma ch
 
 ## Como instalar no Windows
 
+Passo a passo com imagens e download pronto: **[página da aula 1](https://boracriarcomia.github.io/jarvis-openrouter/)**. Ou siga por aqui:
+
 1. Instale o **Python 3.15** pelo site [python.org](https://www.python.org/downloads/). Na primeira tela, marque **Add python.exe to PATH**.
 2. Nesta página, clique em **Code** e depois em **Download ZIP**.
 3. Clique uma vez no arquivo baixado, depois em **Extrair tudo** e em **Extrair**.
